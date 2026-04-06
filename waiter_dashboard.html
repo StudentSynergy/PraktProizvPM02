@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель официанта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Панель официанта: Иванов И.И.</h1>
+        <nav>
+            <a href="login.html">Выход</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Карта столиков</h2>
+        <div class="tables-grid">
+            <div class="table-card free">Стол 1 (4)</div>
+            <div class="table-card occupied">Стол 2 (2)</div>
+            <div class="table-card free">Стол 3 (6)</div>
+            <div class="table-card reserved">Стол 4 (4)</div>
+            <div class="table-card occupied">Стол 5 (8)</div>
+            <div class="table-card free">Стол 6 (2)</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Текущие заказы</h2>
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Заказ №101 (Стол 2)</h3>
+                <p><strong>Статус:</strong> Готовится</p>
+                <ul>
+                    <li>Цезарь с курицей - 1 шт.</li>
+                    <li>Паста Карбонара - 2 шт.</li>
+                    <li>Морс клюквенный - 2 шт.</li>
+                </ul>
+                <button class="btn btn-success">Счет</button>
+            </div>
+            <div class="card">
+                <h3>Заказ №102 (Стол 5)</h3>
+                <p><strong>Статус:</strong> Принят</p>
+                <ul>
+                    <li>Борщ - 1 шт.</li>
+                    <li>Стейк Рибай - 1 шт.</li>
+                </ul>
+                <button class="btn btn-success">Счет</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
